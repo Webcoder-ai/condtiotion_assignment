@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+        }
+       
+       .outer{
+        width: 1000px;
+        height: 1000px;
+        background-color: red;
+        position: relative;
+       }
+       .inner{
+        width: 50px;
+        height: 50px;
+        background-color: blue;
+        position: fixed;
+        left: 50%;
+        top: 50%;
+
+       }
+    </style>
+</head>
+<body>
+      <!-- position absolute --> 
+       <!-- jb app element ko position abosute dete hai to wo upar uth jata hai aur bad waal lement age ajata hai  -->
+
+       <!-- note- ye relative to body kam karta hai jb app element ko move karte menas left se 50px right se 70px jo bhi to wo body ke relative kam karega agar ise app parent ke reltive move karn ahi to ise app parent ko position-relative aur jisko move karna use position- absolute -->
+
+      <!-- position fixed - ye elemnt ko fix kardeta hia app jha fix karo ye bhi body ke relative kam karta hai   ex ye reallife me app website pe side me adds chlate hai  -->
+
+
+       <div class="outer">
+        <div class="inner"></div>
+       </div>
+
+
+
+
+        
+</body>
+</html>
